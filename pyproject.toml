@@ -6,7 +6,7 @@
 name = "inveniordm-py"
 description = "Invenio REST API client."
 readme = "README.rst"
-requires-python = ">=3.7"
+requires-python = ">=3.11"
 license = "MIT"
 authors = [
   { name = "CERN", email = "info@inveniosoftware.org" },
